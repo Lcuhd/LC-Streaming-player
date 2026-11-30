@@ -71,6 +71,13 @@
   padding: 15px;
   border-radius: 10px;
   cursor: pointer;
+  margin-bottom: 10px;
+}
+
+[data-codigo] {
+  background: var(--fundo-btn);
+  padding: 5px 5px;
+  border-radius: 10px;
 }
 /* Cards Mobile */
 
